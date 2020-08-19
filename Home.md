@@ -1,0 +1,1 @@
+Projeto da Proffy Rocketseat desenvolvido durante a semana NLW. No qual o desenvolvimento de uma aplicação em Node.js, React e ReactNative para conectar professores e alunos.
